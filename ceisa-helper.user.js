@@ -1,11 +1,11 @@
 // ==UserScript==
-// @name         CEISA Helper (Milik Sendiri)
+// @name         CEISA Helper (Muhsya Dev)
 // @namespace    local.muhsya
 // @version      2.9
 // @description  Batch export Excel GABUNGAN resmi (21-sheet, langsung dari server CEISA) & download PDF (ZIP) dari portal CEISA 4.0, panel bisa di-drag & minimize, filter tanggal/jenis BC/No Ijin TPB, logger request sebagai pengganti DevTools. Token & kredensial diambil dari sesi login sendiri, tidak ada server pihak ketiga.
 // @match        https://portal.beacukai.go.id/*
-// @updateURL    https://raw.githubusercontent.com/NAMA-USER/NAMA-REPO/main/ceisa-helper.user.js
-// @downloadURL  https://raw.githubusercontent.com/NAMA-USER/NAMA-REPO/main/ceisa-helper.user.js
+// @updateURL    https://github.com/muhsyaifull/Ceisa-Helper/raw/refs/heads/main/ceisa-helper.user.js
+// @downloadURL  https://github.com/muhsyaifull/Ceisa-Helper/raw/refs/heads/main/ceisa-helper.user.js
 // @run-at       document-start
 // @grant        GM_setValue
 // @grant        GM_getValue
