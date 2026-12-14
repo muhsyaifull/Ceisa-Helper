@@ -39,11 +39,10 @@ Tool sejenis yang beredar (mis. "CEISA 4.0 Tool Downloader") menjalankan kode in
 
 Klik link di bawah ini (harus sudah pasang Tampermonkey dulu seperti langkah 1):
 
-** [Install CEISA Helper](https://raw.githubusercontent.com/NAMA-USER/NAMA-REPO/main/ceisa-helper.user.js)**
+** [Install CEISA Helper](https://github.com/muhsyaifull/Ceisa-Helper/raw/refs/heads/main/ceisa-helper.user.js)**
 
 Begitu link itu diklik, Tampermonkey otomatis mendeteksi file `.user.js` dan membuka halaman konfirmasi instalasi — tinggal klik tombol **Install** di pojok kanan atas. Tidak perlu download manual, tidak perlu buka Dashboard sama sekali.
 
-> Catatan buat yang nge-setup repo ini: ganti `NAMA-USER` dan `NAMA-REPO` di link atas (dan di file `ceisa-helper.user.js` pada baris `@updateURL`/`@downloadURL`) sesuai username & nama repository GitHub yang dipakai. Lihat bagian "Cara upload ke GitHub" di bawah.
 
 ### Cara manual (kalau link di atas tidak bisa dipakai)
 
