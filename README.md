@@ -8,10 +8,10 @@ Tool sejenis yang beredar (mis. "CEISA 4.0 Tool Downloader") menjalankan kode in
 
 **CEISA Helper berbeda:**
 
-- ✅ Semua kode ada di dalam **satu file ini** — bisa dibuka & dibaca sendiri dengan text editor, tidak ada kode yang diambil/dijalankan dari server lain.
-- ✅ Token login & data akun **hanya dipakai lokal di browser sendiri**, untuk memanggil API resmi `apis-gw.beacukai.go.id` milik Bea Cukai — **tidak pernah dikirim ke server pihak ketiga mana pun**.
-- ✅ Tidak ada sistem lisensi, tidak ada biaya, tidak ada iklan.
-- ✅ Gratis dipakai dan dimodifikasi sendiri sesuai kebutuhan.
+-  Semua kode ada di dalam **satu file ini** — bisa dibuka & dibaca sendiri dengan text editor, tidak ada kode yang diambil/dijalankan dari server lain.
+-  Token login & data akun **hanya dipakai lokal di browser sendiri**, untuk memanggil API resmi `apis-gw.beacukai.go.id` milik Bea Cukai — **tidak pernah dikirim ke server pihak ketiga mana pun**.
+-  Tidak ada sistem lisensi, tidak ada biaya, tidak ada iklan.
+-  Gratis dipakai dan dimodifikasi sendiri sesuai kebutuhan.
 
 ## Yang dibutuhkan
 
@@ -39,7 +39,7 @@ Tool sejenis yang beredar (mis. "CEISA 4.0 Tool Downloader") menjalankan kode in
 
 Klik link di bawah ini (harus sudah pasang Tampermonkey dulu seperti langkah 1):
 
-**👉 [Install CEISA Helper](https://raw.githubusercontent.com/NAMA-USER/NAMA-REPO/main/ceisa-helper.user.js)**
+** [Install CEISA Helper](https://raw.githubusercontent.com/NAMA-USER/NAMA-REPO/main/ceisa-helper.user.js)**
 
 Begitu link itu diklik, Tampermonkey otomatis mendeteksi file `.user.js` dan membuka halaman konfirmasi instalasi — tinggal klik tombol **Install** di pojok kanan atas. Tidak perlu download manual, tidak perlu buka Dashboard sama sekali.
 
@@ -59,28 +59,6 @@ Begitu link itu diklik, Tampermonkey otomatis mendeteksi file `.user.js` dan mem
 ### Mengecek apakah script sudah aktif
 
 Buka `portal.beacukai.go.id`, login seperti biasa, lalu buka menu **Dokumen Pabean** sampai tabel daftar dokumen tampil. Sebuah panel kecil bertuliskan **"CEISA Helper"** akan muncul di pojok kanan atas halaman.
-
----
-
-## Cara upload repo ini ke GitHub (buat admin/yang nge-setup)
-
-Tidak perlu install Git atau pakai command line — semua lewat website GitHub saja.
-
-1. Buat akun GitHub kalau belum punya: [github.com/signup](https://github.com/signup).
-2. Klik tombol **+** di pojok kanan atas → **New repository**.
-3. Isi **Repository name** (misal `ceisa-helper`), pilih **Public** (wajib Public supaya link raw-nya bisa diakses & Tampermonkey bisa auto-update), lalu klik **Create repository**.
-4. Di halaman repo yang baru dibuat, klik **Add file → Upload files**.
-5. Drag & drop (atau pilih) dua file: `ceisa-helper.user.js` dan `README.md`, lalu klik **Commit changes**.
-6. Buka file `ceisa-helper.user.js` di repo tadi (klik nama filenya), lalu klik tombol **Raw** — itulah link resmi filenya. Formatnya:
-   ```
-   https://raw.githubusercontent.com/NAMA-USER/NAMA-REPO/main/ceisa-helper.user.js
-   ```
-7. **Ganti `NAMA-USER` dan `NAMA-REPO`** di dua tempat ini supaya cocok sama link asli dari langkah 6:
-   - Baris `@updateURL` dan `@downloadURL` di bagian atas file `ceisa-helper.user.js` (lalu upload ulang / replace file di GitHub).
-   - Link **"👉 Install CEISA Helper"** di README ini.
-8. Setelah itu, siapa pun yang dikasih link repo GitHub-nya tinggal buka `README.md`-nya di GitHub dan klik link install — langsung muncul popup Tampermonkey.
-
-> Repo-nya **Public** artinya isi kode bisa dilihat siapa saja (itu bagus — jadi bisa diperiksa, konsisten sama alasan awal bikin tool sendiri yang transparan). Tidak ada data akun/token siapa pun yang ikut ter-upload — file ini cuma kode, token selalu diambil langsung dari browser masing-masing orang yang pakai, bukan ditanam di dalam script.
 
 ---
 
