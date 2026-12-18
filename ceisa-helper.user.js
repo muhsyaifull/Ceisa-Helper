@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         CEISA Helper (Muhsya Dev)
 // @namespace    local.muhsya
-// @version      2.9
+// @version      3.0
 // @description  Batch export Excel GABUNGAN resmi (21-sheet, langsung dari server CEISA) & download PDF (ZIP) dari portal CEISA 4.0, panel bisa di-drag & minimize, filter tanggal/jenis BC/No Ijin TPB, logger request sebagai pengganti DevTools. Token & kredensial diambil dari sesi login sendiri, tidak ada server pihak ketiga.
 // @match        https://portal.beacukai.go.id/*
 // @updateURL    https://github.com/muhsyaifull/Ceisa-Helper/raw/refs/heads/main/ceisa-helper.user.js
@@ -264,7 +264,9 @@
     // "3" = Pengusaha TPB (pihak ASAL/pengirim dokumen), "8" = Tujuan/Penerima Barang.
     { label: 'BC 2.7 IN', kodeDokumen: ['27'], butuhNoIjinTpb: true, labelNoIjinTpb: 'No Ijin TPB Tujuan (milik CWII) — centang satu atau lebih', kodeEntitasCek: '8' },
     { label: 'BC 2.7 OUT', kodeDokumen: ['27'], butuhNoIjinTpb: true, labelNoIjinTpb: 'No Ijin TPB Asal (milik CWII) — centang satu atau lebih', kodeEntitasCek: '3' },
+    { label: 'BC 3.0', kodeDokumen: ['30'] },   // TODO: konfirmasi kode persis dari hasil filter
     { label: 'BC 4.0', kodeDokumen: ['40'] },
+    { label: 'BC 4.1', kodeDokumen: ['41'] },   // TODO: konfirmasi kode persis dari hasil filter
   ];
 
   // Preset No Ijin TPB milik CWII (dari dua lisensi KB yang dimiliki).
