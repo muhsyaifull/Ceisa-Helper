@@ -1,17 +1,4 @@
-# CEISA Helper (Milik Sendiri)
-
-Userscript Tampermonkey untuk membantu proses download/export dokumen di portal **CEISA 4.0** ([portal.beacukai.go.id](https://portal.beacukai.go.id)) — khusus batch export **Excel GABUNGAN resmi (21-sheet)** dan **PDF**, dengan filter rentang tanggal, jenis dokumen BC, dan No Ijin TPB.
-
-## Kenapa tool ini dibuat
-
-Tool sejenis yang beredar (mis. "CEISA 4.0 Tool Downloader") menjalankan kode inti yang **diambil dari server pihak ketiga setiap kali dipakai**, bukan dari file script itu sendiri — sehingga tidak bisa diperiksa isinya, dan ada sistem lisensi/berbayar yang mengharuskan data akun terkirim ke server tersebut.
-
-**CEISA Helper berbeda:**
-
--  Semua kode ada di dalam **satu file ini** — bisa dibuka & dibaca sendiri dengan text editor, tidak ada kode yang diambil/dijalankan dari server lain.
--  Token login & data akun **hanya dipakai lokal di browser sendiri**, untuk memanggil API resmi `apis-gw.beacukai.go.id` milik Bea Cukai — **tidak pernah dikirim ke server pihak ketiga mana pun**.
--  Tidak ada sistem lisensi, tidak ada biaya, tidak ada iklan.
--  Gratis dipakai dan dimodifikasi sendiri sesuai kebutuhan.
+# CEISA Helper 
 
 ## Yang dibutuhkan
 
@@ -28,9 +15,6 @@ Tool sejenis yang beredar (mis. "CEISA 4.0 Tool Downloader") menjalankan kode in
    - Firefox: [Firefox Add-ons — Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/)
 2. Klik **Add to Chrome** / **Add to Firefox** (atau tombol serupa), lalu **Add extension** saat diminta konfirmasi.
 3. Setelah terpasang, akan muncul ikon Tampermonkey (kotak hitam bertuliskan "TM") di pojok kanan atas browser, di sebelah kolom alamat.
-
-> Kalau ikonnya tidak kelihatan: klik ikon potongan puzzle (Extensions) di sebelah kolom alamat, lalu klik ikon pin di sebelah Tampermonkey supaya selalu tampil.
-
 ---
 
 ## 2. Install script CEISA Helper
@@ -122,4 +106,6 @@ Ada juga dua opsi tambahan (tidak dicentang secara default) kalau dibutuhkan:
 
 ---
 
-*Dibuat untuk keperluan internal — bukan produk resmi Direktorat Jenderal Bea dan Cukai.*
+*Dibuat untuk keperluan internal bukan produk resmi Direktorat Jenderal Bea dan Cukai.*
+
+Muhsya--
